@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T20:05:59.494292+00:00",
+  "generated_at_utc": "2026-12-03T23:46:42.990372+00:00",
   "us_10y_nominal_yield": null,
   "us_core_cpi_yoy_pct": null,
   "us_real_yield": null,
@@ -10,7 +10,7 @@
   "spread_rolling_mean": null,
   "spread_rolling_std": null,
   "spread_z_score": null,
-  "vix_close": 18.5,
+  "vix_close": 18.459999,
   "signal": "Neutral",
   "warnings": [
     "Missing required macro series: AU nominal yield, AU CPI",
