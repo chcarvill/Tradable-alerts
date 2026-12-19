@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T03:58:09.651299+00:00",
+  "generated_at_utc": "2026-12-19T03:55:14.892949+00:00",
   "us_10y_nominal_yield": null,
   "us_core_cpi_yoy_pct": null,
   "us_real_yield": null,
@@ -10,10 +10,10 @@
   "spread_rolling_mean": null,
   "spread_rolling_std": null,
   "spread_z_score": null,
-  "vix_close": 20.379999,
+  "vix_close": 17.389999,
   "signal": "Neutral",
   "warnings": [
-    "Missing required macro series: AU nominal yield, AU CPI",
+    "Missing required macro series: US nominal yield, US CPI, AU nominal yield, AU CPI",
     "Aligned macro frame is empty; no signal computed."
   ]
 }
